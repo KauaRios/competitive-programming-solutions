@@ -1,8 +1,7 @@
 #include <stdio.h>
- 
+
 int main() {
     int num_funcionario;
-
     int horas;
     float valor_hora;
 
