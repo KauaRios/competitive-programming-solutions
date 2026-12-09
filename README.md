@@ -9,6 +9,7 @@ Repositório pessoal com soluções de exercícios de lógica, algoritmos e estr
 | **Beecrowd** | [`BEECROWD/C/`](BEECROWD/C) | C | 10 soluções + 1 em andamento (`1024incompleto.c`) |
 | **Neps Academy** | [`neps_academy/`](neps_academy) | C, Python | 6 problemas (7 arquivos, incluindo `324` em C e Python) |
 | **Exercism** | [`EXERCISM/C/`](EXERCISM/C) | C | `Difference_of_squares` |
+| **Estudos**   
 
 ## Estrutura
 
