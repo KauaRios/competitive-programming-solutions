@@ -20,6 +20,7 @@ competitive-programming-solutions/
 │   └── C/
 │       └── Difference_of_squares/
 ├── neps_academy/           # Exercícios numerados por ID do Neps Academy
+├── Estudos/         #Estudos para melhorar nas questões 
 └── README.md
 ```
 
